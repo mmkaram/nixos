@@ -9,7 +9,7 @@ Ground up [nixos](https://www.nixos.org) configuration. Includes a lot of neovim
 - [Nvim](#Nvim)
 - [TODOs](#TODOs)
 
-<!-- /TOC -->
+<!-- TOC -->
 
 ## Home-Manager
 
