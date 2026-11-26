@@ -17,7 +17,7 @@ in
 
   systemd.tmpfiles.rules = [
     "d /var/lib/comfyui 0755 dd0k users -"
-    "d /var/lib/comfyui/models 0755 dd0k users -"
+    "d /srv/comfyui/models 0755 dd0k users -"
     "d /var/lib/comfyui/custom_nodes 0755 dd0k users -"
     "d /var/lib/comfyui/input 0755 dd0k users -"
     "d /var/lib/comfyui/output 0755 dd0k users -"
@@ -29,7 +29,7 @@ in
     autoStart = true;
     ports = [ "127.0.0.1:8188:8188" ];
     volumes = [
-      "/var/lib/comfyui/models:/opt/comfyui/models:rw"
+      "/srv/comfyui/models:/opt/comfyui/models:rw"
       "/var/lib/comfyui/custom_nodes:/opt/comfyui/custom_nodes:rw"
       "/var/lib/comfyui/input:/opt/comfyui/input:rw"
       "/var/lib/comfyui/output:/opt/comfyui/output:rw"

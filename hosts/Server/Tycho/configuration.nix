@@ -11,6 +11,7 @@
     ./wiki.nix
     ./torrent.nix
     ./sonarr.nix
+    ./seerr.nix
     ./radarr.nix
     ./lidarr.nix
     ./readarr.nix
@@ -18,6 +19,7 @@
     ./homepage.nix
     ./vaultwarden.nix
     ./microbin.nix
+    ./n8n.nix
     ./navidrome.nix
     ./jellyfin.nix
     ./forgejo.nix
@@ -145,6 +147,7 @@
         "wiki.mmkaram.dev" = "http://127.0.0.1:8089";
         "qbt.mmkaram.dev" = "http://10.200.200.2:8080";
         "sonarr.mmkaram.dev" = "http://127.0.0.1:8989";
+        "seerr.mmkaram.dev" = "http://127.0.0.1:5055";
         "readarr.mmkaram.dev" = "http://127.0.0.1:8787";
         "prowlarr.mmkaram.dev" = "http://127.0.0.1:9696";
         "lidarr.mmkaram.dev" = "http://127.0.0.1:8686";
@@ -161,6 +164,7 @@
         "ai.mmkaram.dev" = "http://127.0.0.1:8081";
         "beszel.mmkaram.dev" = "http://127.0.0.1:8090";
         "conduit.mmkaram.dev" = "http://[::1]:1728";
+        "n8n.mmkaram.dev" = "http://127.0.0.1:5678";
       };
 
       default = "http_status:404";
