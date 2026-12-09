@@ -1,4 +1,5 @@
 {
+  lib,
   ...
 }:
 {
@@ -11,11 +12,13 @@
   systemd.services.sonarr.serviceConfig = {
     # Sonarr listens on 8989 by default; force localhost bind
     Environment = [ "SONARR__BINDADDRESS=127.0.0.1" ];
+    UMask = lib.mkForce "0002";
+    PrivateUsers = lib.mkForce false;
   };
 
   # Directories Sonarr + qBittorrent will need
   systemd.tmpfiles.rules = [
-    "d /srv/library/shows 2775 sonarr users -"
+    "d /srv/library/shows 2775 sonarr media -"
     "d /srv/downloads 2775 qbt users -"
     "d /srv/downloads/incomplete 2775 qbt users -"
     "d /srv/downloads/complete 2775 qbt users -"
@@ -37,7 +40,4 @@
     "media"
     "users"
   ];
-
-  # Optional: enforce group-writable creation for Sonarr
-  # systemd.services.sonarr.serviceConfig.UMask = "0002";
 }

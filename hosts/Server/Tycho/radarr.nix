@@ -11,6 +11,7 @@
       "RADARR__PORT=7878"
     ];
     UMask = lib.mkForce "0002";
+    PrivateUsers = lib.mkForce false;
   };
 
   users.users.radarr.extraGroups = [

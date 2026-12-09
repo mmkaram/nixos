@@ -1,4 +1,4 @@
-{ ... }:
+{ lib, ... }:
 {
   services.navidrome = {
     enable = true;
@@ -43,4 +43,6 @@
     openFirewall = true;
   };
 
+  # Navidrome runs as dd0k, who is a member of the shared media group.
+  systemd.services.navidrome.serviceConfig.PrivateUsers = lib.mkForce false;
 }

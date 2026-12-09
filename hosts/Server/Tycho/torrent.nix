@@ -34,7 +34,7 @@ in
 
   # Download directories
   systemd.tmpfiles.rules = [
-    "d /srv/library/downloads 0775 qbt users -"
+    "d /srv/library/downloads 2775 qbt media -"
     "d /var/lib/qbt 0750 qbt qbt -"
   ];
 
@@ -151,6 +151,7 @@ in
     serviceConfig = {
       User = "qbt";
       Group = "qbt";
+      UMask = "0002";
       NetworkNamespacePath = "/run/netns/${nsName}";
       ExecStart = "${pkgs.qbittorrent-nox}/bin/qbittorrent-nox --webui-port=8080";
       Restart = "on-failure";
