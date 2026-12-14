@@ -147,10 +147,6 @@ in
         config = toLuaFile ./format.lua;
       }
       {
-        plugin = comment-nvim;
-        config = toLua "require('Comment').setup()";
-      }
-      {
         plugin = indent-blankline-nvim;
         config = toLuaFile ./indent.lua;
       }
