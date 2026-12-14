@@ -44,7 +44,7 @@ in
   };
 
   services.ollama = {
-    enable = false;
+    enable = true;
     package = stablePkgs.ollama-cuda;
 
     host = "0.0.0.0";
@@ -59,7 +59,7 @@ in
   };
 
   services.open-webui = {
-    enable = false;
+    enable = true;
     package = pkgs.open-webui;
 
     host = "127.0.0.1";
