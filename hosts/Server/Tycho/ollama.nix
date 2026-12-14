@@ -51,10 +51,7 @@ in
     port = 11434;
 
     loadModels = [
-      "deepseek-r1:14b"
-      "qwen3:14b"
-      "x/z-image-turbo:fp8"
-      "gemma4:e4b"
+      "qwen3:8b"
     ];
   };
 
