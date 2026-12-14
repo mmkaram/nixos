@@ -90,6 +90,7 @@
   services.dokploy = {
     enable = false;
 
+    # TODO: Use agenix
     database.passwordFile = "/var/lib/secrets/dokploy-db-password";
 
     port = "3100:3000";
@@ -104,9 +105,9 @@
 
   services.immich = {
     enable = true;
-	host = "0.0.0.0";
+    host = "0.0.0.0";
     port = 2283;
-	openFirewall = true;
+    openFirewall = true;
     mediaLocation = "/srv/library/images";
   };
 
