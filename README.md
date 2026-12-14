@@ -38,4 +38,3 @@ Useful lua pages
 - [ ] Linkwarden
 - [ ] secret last.fm api key
 - [ ] run factorio/minecraft server?
-- [ ] get neovim config
