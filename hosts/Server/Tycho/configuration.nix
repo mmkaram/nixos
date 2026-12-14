@@ -30,6 +30,7 @@
     ./ollama.nix
     ./beszel.nix
     ./conduit.nix
+    ./hermes.nix
     inputs.nix-dokploy.nixosModules.dokploy
     inputs.home-manager.nixosModules.default
   ];
