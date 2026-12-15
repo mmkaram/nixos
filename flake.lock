@@ -166,6 +166,26 @@
         "type": "github"
       }
     },
+    "joplin-hermes": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797323013,
+        "narHash": "sha256-X0tAPT/l5CeVLRj8pmXEioCRbaoPuLqY3OZfoNG/6m4=",
+        "ref": "refs/heads/main",
+        "rev": "f6a25afa087c679517860d9f14203b760623cd21",
+        "revCount": 1,
+        "type": "git",
+        "url": "https://git.mmkaram.dev/mmkaram/joplin-hermes.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://git.mmkaram.dev/mmkaram/joplin-hermes.git"
+      }
+    },
     "monocoque": {
       "inputs": {
         "fenix": "fenix",
@@ -343,6 +363,7 @@
         "agenix": "agenix",
         "hermes-agent": "hermes-agent",
         "home-manager": "home-manager_2",
+        "joplin-hermes": "joplin-hermes",
         "monocoque": "monocoque",
         "nix-dokploy": "nix-dokploy",
         "nixos-hardware": "nixos-hardware",
