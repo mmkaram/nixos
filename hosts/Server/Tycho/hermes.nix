@@ -13,8 +13,16 @@
       model.model = "gpt-6-sol";
       terminal.backend = "local";
       browser.executable_path = "${pkgs.chromium}/bin/chromium";
+      webapp = {
+         enabled = true;
+         host = "127.0.0.1";
+         port = 9120;
+         public_url = "https://hermes.mmkaram.dev";
+      };
+      dashboard.oauth.client_id = "agent:cmxpdfigy000kta02i7o895lp";
     };
     environmentFiles = [ "/var/lib/hermes/messaging.env" ];
+
   };
 
   services.hermes-joplin.enable = true;
