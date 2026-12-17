@@ -69,6 +69,22 @@
     eyed3
   ];
 
+  users.users.mhuq = {
+    isNormalUser = true;
+    description = "Musa Huq";
+    extraGroups = [
+      "users"
+      "networkmanager"
+      "docker"
+      "libvirtd"
+    ];
+    packages = with pkgs; [
+      git
+      python3
+      neovim
+    ];
+  };
+
   users.users.mh0 = {
     isNormalUser = true;
     description = "Mohammed Karam";
@@ -80,8 +96,6 @@
     ];
     packages = with pkgs; [
       git
-      fish
-      just
       neovim
     ];
   };
