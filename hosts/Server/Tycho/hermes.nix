@@ -10,7 +10,7 @@
     addToSystemPackages = true;
     settings = {
       model.provider = "openai-codex";
-      model.model = "gpt-6-sol";
+      model.model = "gpt-6.1-sol";
       terminal.backend = "local";
       browser.executable_path = "${pkgs.chromium}/bin/chromium";
       webapp = {
