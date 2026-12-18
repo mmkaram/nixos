@@ -8,9 +8,14 @@
   services.hermes-agent = {
     enable = true;
     addToSystemPackages = true;
+    package =
+    inputs.hermes-agent.packages.${pkgs.stdenv.hostPlatform.system}.default.override {
+      version = "1.0.4";
+      distance = 133;
+    };
     settings = {
       model.provider = "openai-codex";
-      model.model = "gpt-6.1-sol";
+      model.model = "gpt-6.1-terra";
       terminal.backend = "local";
       browser.executable_path = "${pkgs.chromium}/bin/chromium";
       webapp = {
@@ -18,6 +23,7 @@
         host = "127.0.0.1";
         port = 9120;
         public_url = "https://hermes.mmkaram.dev";
+        plugins.enabled = [ "memory-wiki" ];
       };
       dashboard.oauth.client_id = "agent:cmxpdfigy000kta02i7o895lp";
       fallback_providers = [
