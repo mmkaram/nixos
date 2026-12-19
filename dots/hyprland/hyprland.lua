@@ -159,6 +159,7 @@ hl.bind("ALT + Page_Up", hl.dsp.exec_cmd("playerctl previous"))
 hl.bind("CTRL + ALT + V", hl.dsp.exec_cmd([[sh -c "cliphist list | rofi -dmenu | cliphist decode | wl-copy"]]))
 hl.bind("ALT + Tab", hl.dsp.exec_cmd("rofi -show window -show-icons"))
 hl.bind("SUPER + semicolon", hl.dsp.exec_cmd("rofimoji --action copy"))
+hl.bind("SUPER + X", hl.dsp.exec_cmd("whisrs toggle"))
 
 hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
