@@ -225,7 +225,7 @@ let
   audioTools = with pkgs; [
     pulseaudio
     feishin
-    spotify
+    whisrs
   ];
   browsingTools = with pkgs; [
     inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".default
