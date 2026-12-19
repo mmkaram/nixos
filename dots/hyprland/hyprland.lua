@@ -157,6 +157,10 @@ hl.bind("ALT + Page_Down", hl.dsp.exec_cmd("playerctl next"))
 hl.bind("ALT + Page_Up", hl.dsp.exec_cmd("playerctl previous"))
 
 hl.bind("CTRL + ALT + V", hl.dsp.exec_cmd([[sh -c "cliphist list | rofi -dmenu | cliphist decode | wl-copy"]]))
+hl.bind(
+	"CTRL + ALT + SHIFT + V",
+	hl.dsp.exec_cmd([[sh -c "cliphist list | rofi -dmenu -no-custom -p 'Delete clipboard entry' | cliphist delete"]])
+)
 hl.bind("ALT + Tab", hl.dsp.exec_cmd("rofi -show window -show-icons"))
 hl.bind("SUPER + semicolon", hl.dsp.exec_cmd("rofimoji --action copy"))
 hl.bind("SUPER + X", hl.dsp.exec_cmd("whisrs toggle"))
