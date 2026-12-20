@@ -82,6 +82,10 @@
       git
       python3
       neovim
+      docker
+      codex
+      grep
+      ripgrep
     ];
   };
 
