@@ -5,7 +5,6 @@ let
     "atuin"
     "cloudflaresecret"
     "mediawiki"
-    "microbin"
     "mullvad-wg-address"
     "mullvad-wg-private"
     "openrouter"

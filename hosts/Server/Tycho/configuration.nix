@@ -18,7 +18,6 @@
     ./prowlarr.nix
     ./homepage.nix
     ./vaultwarden.nix
-    ./microbin.nix
     ./n8n.nix
     ./navidrome.nix
     ./jellyfin.nix

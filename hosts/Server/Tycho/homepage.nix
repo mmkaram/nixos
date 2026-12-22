@@ -79,12 +79,6 @@
             };
           }
           {
-            Microbin = {
-              href = "https://bin.mmkaram.dev";
-              description = "Paste bin";
-            };
-          }
-          {
             Open-WebUI = {
               href = "https://ai.mmkaram.dev";
               description = "AI Chatbot";
@@ -121,8 +115,6 @@
               href = "https://git.mmkaram.dev";
               description = "Git hosting";
             };
-          }
-          {
           }
         ];
       }
