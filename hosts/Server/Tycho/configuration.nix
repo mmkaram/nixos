@@ -31,7 +31,6 @@
     ./beszel.nix
     ./conduit.nix
     ./hermes.nix
-    inputs.nix-dokploy.nixosModules.dokploy
     inputs.home-manager.nixosModules.default
   ];
 
@@ -107,15 +106,6 @@
   virtualisation.docker.enable = true;
   virtualisation.docker.daemon.settings.live-restore = false;
 
-  services.dokploy = {
-    enable = false;
-
-    # TODO: Use agenix
-    database.passwordFile = "/var/lib/secrets/dokploy-db-password";
-
-    port = "3100:3000";
-  };
-
   services.uptime-kuma = {
     enable = true;
     settings = {
@@ -177,7 +167,6 @@
         "vault.mmkaram.dev" = "http://127.0.0.1:8222";
         "audiobook.mmkaram.dev" = "http://127.0.0.1:8000";
         "bin.mmkaram.dev" = "http://127.0.0.1:9090";
-        "dokploy.mmkaram.dev" = "http://127.0.0.1:3100";
         "sync.mmkaram.dev" = "http://127.0.0.1:8384";
         "cockpit.mmkaram.dev" = "http://127.0.0.1:9091";
         "monocoque.mmkaram.dev" = "http://0.0.0.0:4002";

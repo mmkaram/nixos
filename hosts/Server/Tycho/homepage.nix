@@ -123,10 +123,6 @@
             };
           }
           {
-            Dokploy = {
-              href = "https://dokploy.mmkaram.dev";
-              description = "PaaS";
-            };
           }
         ];
       }
