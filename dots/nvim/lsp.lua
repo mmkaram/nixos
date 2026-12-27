@@ -39,8 +39,8 @@ vim.lsp.config("rust_analyzer", {
 	settings = {
 		["rust-analyzer"] = {
 			cargo = {
-				features = { "ssr" },
-				noDefaultFeatures = true,
+				-- features = { "ssr" },
+				-- noDefaultFeatures = true,
 			},
 			diagnostics = {
 				disabled = { "proc-macro-disabled" },
