@@ -43,6 +43,23 @@
   # Agent screen configuration
   programs.nix-ld.enable = true;
 
+  programs.nix-ld.libraries = with pkgs; [
+    libx11
+    libxtst
+    libxrandr
+    libxi
+    libxcursor
+    libxext
+    libxfixes
+    libxkbcommon
+    at-spi2-core
+    glib
+    gtk3
+    dbus
+    libGL
+    stdenv.cc.cc.lib
+  ];
+
   environment.systemPackages = with pkgs; [
     tigervnc
     xfce.xfwm4
