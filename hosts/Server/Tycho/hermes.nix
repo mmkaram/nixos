@@ -62,17 +62,17 @@
 
   environment.systemPackages = with pkgs; [
     tigervnc
-    xfce.xfwm4
-    xfce.xfce4-panel
-    xfce.xfdesktop
-    xfce.xfce4-settings
-    xfce.xfce4-terminal
-    xorg.xauth
-    xorg.xdpyinfo
-    xorg.setxkbmap
-    xorg.xprop
-    xorg.xset
-    xorg.xsetroot
+    xfwm4
+    xfce4-panel
+    xfdesktop
+    xfce4-settings
+    xfce4-terminal
+    xauth
+    xdpyinfo
+    setxkbmap
+    xprop
+    xset
+    xsetroot
     dbus
   ];
 

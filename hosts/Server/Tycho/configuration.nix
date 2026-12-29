@@ -82,7 +82,6 @@
       neovim
       docker
       codex
-      grep
       ripgrep
     ];
   };
