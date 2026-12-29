@@ -8,6 +8,21 @@
   services.hermes-agent = {
     enable = true;
     addToSystemPackages = true;
+    extraPackages = with pkgs; [
+      tigervnc
+      xfwm4
+      xfce4-panel
+      xfdesktop
+      xfce4-settings
+      xfce4-terminal
+      xauth
+      xdpyinfo
+      setxkbmap
+      xprop
+      xset
+      xsetroot
+      dbus
+    ];
     package = inputs.hermes-agent.packages.${pkgs.stdenv.hostPlatform.system}.default.override {
       version = "1.0.4";
       distance = 133;
