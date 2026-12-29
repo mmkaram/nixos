@@ -8,8 +8,7 @@
   services.hermes-agent = {
     enable = true;
     addToSystemPackages = true;
-    package =
-    inputs.hermes-agent.packages.${pkgs.stdenv.hostPlatform.system}.default.override {
+    package = inputs.hermes-agent.packages.${pkgs.stdenv.hostPlatform.system}.default.override {
       version = "1.0.4";
       distance = 133;
     };
@@ -40,4 +39,41 @@
   };
 
   services.hermes-joplin.enable = true;
+
+  # Agent screen configuration
+  programs.nix-ld.enable = true;
+
+  programs.nix-ld.libraries = with pkgs; [
+    libx11
+    libxtst
+    libxrandr
+    libxi
+    libxcursor
+    libxext
+    libxfixes
+    libxkbcommon
+    at-spi2-core
+    glib
+    gtk3
+    dbus
+    libGL
+    stdenv.cc.cc.lib
+  ];
+
+  environment.systemPackages = with pkgs; [
+    tigervnc
+    xfce.xfwm4
+    xfce.xfce4-panel
+    xfce.xfdesktop
+    xfce.xfce4-settings
+    xfce.xfce4-terminal
+    xorg.xauth
+    xorg.xdpyinfo
+    xorg.setxkbmap
+    xorg.xprop
+    xorg.xset
+    xorg.xsetroot
+    dbus
+  ];
+
 }
