@@ -30,6 +30,7 @@
     ./beszel.nix
     ./conduit.nix
     ./hermes.nix
+    ./homebox.nix
     inputs.home-manager.nixosModules.default
   ];
 
@@ -174,6 +175,7 @@
         "conduit.mmkaram.dev" = "http://[::1]:1728";
         "n8n.mmkaram.dev" = "http://127.0.0.1:5678";
         "hermes.mmkaram.dev" = "http://127.0.0.1:9120";
+        "homebox.mmkaram.dev" = "http://127.0.0.1:7745";
       };
 
       default = "http_status:404";
